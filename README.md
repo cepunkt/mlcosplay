@@ -115,7 +115,7 @@ For deeper mechanical explanation, see [mlpoking](https://github.com/cepunkt/mlp
 
 ## License
 
-CC0 - Public domain. Use it, test it, build on it.
+MIT - see [LICENSE](LICENSE). Use it, test it, build on it.
 
 ---
 
