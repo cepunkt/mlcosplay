@@ -14,7 +14,6 @@ investigation of how personality archetype positioning affects LLM output behavi
 
 Supporting files:
 - `alex1.md` -- Original test file (Tsundere, older revision 2026-01-30)
-- `character_substrate.md` -- Minimal base template (Hinedere, no archetype description)
 
 ---
 
