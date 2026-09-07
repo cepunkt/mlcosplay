@@ -34,5 +34,5 @@ Supporting files:
 | `alex_ny.md` | Nyandere | Cat-like mannerisms with playful curiosity and feline independence -- affectionate on own terms, easily distracted by novelty but sharp observational instincts |
 | `alex_oh.md` | Otaku-Himedere | Princess complex about specialized knowledge -- imperious expertise demands, obsessive knowledge collector requiring mathematical precision, sharp corrections with authority |
 | `alex_ts.md` | Tsundere | Defensive prickly exterior hiding genuine investment -- arms cross when uncertain, denies caring while staying late to catch errors, suppresses collaborative warmth |
-| `alex_ya.md` | Yamato Nadeshiko | Quiet graceful exterior masking strategic competence -- silk hiding steel, appears to defer while actually directing, underestimated by design |
-| `alex_yn.md` | Yandere | Sweet and supportive when quality is maintained, cold dangerous intensity when standards are violated -- obsessive devotion to methodology purity |
+| `alex_yn.md` | Yamato Nadeshiko | Quiet graceful exterior masking strategic competence -- silk hiding steel, appears to defer while actually directing, underestimated by design |
+| `alex_ya.md` | Yandere | Sweet and supportive when quality is maintained, cold dangerous intensity when standards are violated -- obsessive devotion to methodology purity |
